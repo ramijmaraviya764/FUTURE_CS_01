@@ -1,0 +1,19 @@
+Tools Used
+
+1. Nmap
+- Used for port scanning and service enumeration.
+
+2. WhatWeb
+- Used for technology fingerprinting and HTTP header analysis.
+
+3. cURL
+- Used for inspecting HTTP response headers and server communication.
+
+4. OWASP ZAP
+- Used for passive vulnerability scanning and security analysis.
+
+5. Browser Developer Tools
+- Used for inspecting network requests, APIs, and client-side behavior.
+
+6. Canva
+- Used for professional vulnerability assessment report design.

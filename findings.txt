@@ -1,0 +1,21 @@
+Findings Summary
+
+1. Missing Content Security Policy (CSP)
+Severity: Medium
+Description:
+The application does not implement a Content Security Policy header, increasing the risk of XSS attacks.
+
+2. Missing Anti-Clickjacking Header
+Severity: Medium
+Description:
+The X-Frame-Options header was missing, which may allow clickjacking attacks.
+
+3. Information Disclosure
+Severity: Low
+Description:
+HTTP response headers exposed infrastructure-related information such as Vercel identifiers.
+
+4. Permissive CORS Configuration
+Severity: Low
+Description:
+The Access-Control-Allow-Origin configuration appeared permissive and may allow unauthorized cross-origin access.
